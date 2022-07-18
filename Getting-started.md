@@ -1,0 +1,31 @@
+## Prerequisites
+Playnite 9, GlosSI and Steam must be installed. For instructions on how to install GlosSI, take a look at the [GlosSI Discord](https://discord.gg/T9b4D5y) `#spoonfeeding` text channel.
+
+## Configuring settings
+You can modify the behavior of the extension via the settings panel. Only the path settings are required to be set.
+
+### General settings
+
+#### Editing the GlosSI configuration used when creating new shortcuts
+The default configuration to be used when automatically creating Steam shortcuts for games can be changed via the "Edit the GlosSI configuration used when creating new shortcuts" button. This will open the `.json` file used to store configurations. It can either be modified directly or you can replace its contents with a configuration made through the GlosSIConfig user interface.
+
+#### Default Steam overlay
+A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see <TODO> for how to add a game specific overlay). To use a default Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe and then enter the name of the shortcut in the settings menu.
+
+### Desktop Mode Settings
+Toggle whether Steam shortcuts should be launched when starting games by default when the application is started.
+
+### Fullscreen Mode Settings
+One can toggle whether the extension should be used in fullscreen mode.
+Additionally, a Playnite Steam Overlay can be used. If configured, this Steam overlay will be used while navigating your Playnite library. To use a Playnite Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe and then enter the name of the shortcut in the settings menu.
+
+### Path settings (required)
+The paths to your Steam `shortcuts.vdf` file and GlosSI folder are required.
+
+`shortcuts.vdf` is the file that stores information about the non-Steam shortcuts. If it was not automatically found, it can be found in your Steam installation folder, `Steam\userdata\<your ID>\config`. The GlosSI folder is the folder where GlosSIConfig.exe and GlosSITarget.exe can be found.
+
+## Using the extension with controllers
+If you have a controller connected, you may want to use Steam's big-picture overlay. To do so, make sure to enable in the Steam "Settings" → "In-Game" → "Use the Big Picture Overlay when using a Steam Input Enabled controller from the desktop." Also check out "Settings" → "Controller" → "General Controller Settings" and enable everything that is relevant to you.
+
+
+**Tip:** If the name of the Playnite game is identical to the name of a Steam game, community controller mappings for the game can be found in the overlay!
