@@ -7,8 +7,8 @@ To remove the Steam overlay for games, click on "Remove Integration" instead of 
 ## Tags
 The extension currently uses two tags, "[GI] Integrated" and "[GI] Ignored". There is generally no reason to touch the "[GI] Integrated", unless you are adding/removing Steam shortcuts manually. The "[GI] Ignored" can be freely removed and added to games. A game with the "[GI] Ignored" will be treated as non-existent to the extension (i.e. no adding/removing of integration and no launching of Steam shortcuts).
 
-## Top Panel Button
+## Top panel button
 Press the button to toggle whether Steam shortcuts should be launched when starting games. The button can also be used while in-game.
 
-## Starting/Closing games
-Depending on your settings, when launching a game that has been added (i.e. has the "[GI] Integrated" tag) any currently running GlosSI Steam shortcuts will be closed and the overlay specific to the game will be opened. When closing the game, the game specific overlay will be closed, and if Playnite is running in fullscreen mode with a [Playnite Steam Overlay configured](Getting-started#fullscreen-mode-settings), that overlay will be launched.
+## Starting & closing games
+Depending on your settings, when launching a game that has been added (i.e. has the "[GI] Integrated" tag) any currently running GlosSI Steam shortcuts will be closed and the overlay specific to the game will be opened (or the default overlay, if enabled and if no game specific overlay has been set for the game). When closing the game, the overlay will be closed, and if Playnite is running in fullscreen mode with a [Playnite Steam Overlay configured](Getting-started#fullscreen-mode-settings), that overlay will be launched.
