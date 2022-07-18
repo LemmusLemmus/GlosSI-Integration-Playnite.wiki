@@ -1,0 +1,14 @@
+## Adding integration
+For Steam overlays to be launched for games, they have to be added via the right-click menu. Select one or more games, right-click, go to "GlosSI Integration" and click add. The games should now be added (unless they are Steam games, since most Steam games natively support the Steam overlay). If Steam is already running, it must be restarted for the changes to take effect. Games are added irrespective of their installation status.
+
+## Removing integration
+To remove the Steam overlay for games, click on "Remove Integration" instead of "Add Integration".
+
+## Tags
+The extension currently uses two tags, "[GI] Integrated" and "[GI] Ignored". There is generally no reason to touch the "[GI] Integrated", unless you are adding/removing Steam shortcuts manually. The "[GI] Ignored" can be freely removed and added to games. A game with the "[GI] Ignored" will be treated as non-existent to the extension (i.e. no adding/removing of integration and no launching of Steam shortcuts).
+
+## Top Panel Button
+Press the button to toggle whether Steam shortcuts should be launched when starting games. The button can also be used while in-game.
+
+## Starting/Closing games
+Depending on your settings, when launching a game that has been added (i.e. has the "[GI] Integrated" tag) any currently running GlosSI Steam shortcuts will be closed and the overlay specific to the game will be opened. When closing the game, the game specific overlay will be closed, and if Playnite is running in fullscreen mode with a [Playnite Steam Overlay configured](Getting-started#fullscreen-mode-settings), that overlay will be launched.
