@@ -12,17 +12,17 @@ The default configuration to be used when automatically creating Steam shortcuts
 #### Default Steam overlay
 A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see "[adding integration](Usage#adding-integration)" for how to add a game specific overlay). To use a default Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe and then enter the name of the shortcut in the settings menu.
 
-### Desktop Mode Settings
+### Desktop mode settings
 Toggle whether Steam shortcuts should be launched when starting games by default when the application is started.
 
-### Fullscreen Mode Settings
+### Fullscreen mode settings
 One can toggle whether the extension should be used in fullscreen mode.
 Additionally, a Playnite Steam Overlay can be used. If configured, this Steam overlay will be used while navigating your Playnite library. To use a Playnite Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe and then enter the name of the shortcut in the settings menu.
 
 ### Path settings (required)
 The paths to your Steam `shortcuts.vdf` file and GlosSI folder are required.
 
-`shortcuts.vdf` is the file that stores information about the non-Steam shortcuts. If it was not automatically found, it can be found in your Steam installation folder, `Steam\userdata\<your ID>\config`. The GlosSI folder is the folder where GlosSIConfig.exe and GlosSITarget.exe can be found.
+`shortcuts.vdf` is the file that stores information about the non-Steam shortcuts. If it was not automatically found, it can be found in your Steam installation folder, under `Steam\userdata\<your ID>\config`. The GlosSI folder is the folder where GlosSIConfig.exe and GlosSITarget.exe is located.
 
 ## Using the extension with controllers
 If you have a controller connected, you may want to use Steam's big-picture overlay. To do so, make sure to enable in the Steam "Settings" → "In-Game" → "Use the Big Picture Overlay when using a Steam Input Enabled controller from the desktop." Also check out "Settings" → "Controller" → "General Controller Settings" and enable everything that is relevant to you.
