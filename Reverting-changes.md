@@ -1,5 +1,5 @@
 *If you need to revert changes made by this extension due to an issue with the software, please report it here on GitHub!*
-<br><br>After reverting any changes, remember that Steam has to be restarted for the changes to take effect.
+<br><br>After reverting any changes, remember that Steam has to be [restarted](https://github.com/LemmusLemmus/GlosSI-Integration-Playnite/wiki/Usage#restarting-steam) for the changes to take effect.
 
 ## Reverting changes automatically
 To revert all changes made by the extension, select every integrated game (including hidden games) in your library and click on "Remove Integration" in the right-click menu. If this doesn't work, or if something else went wrong and you want to return your Steam shortcuts to exactly how they were before you used this plugin, follow the instructions below.
