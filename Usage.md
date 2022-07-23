@@ -1,11 +1,16 @@
 ## Adding integration
-For Steam overlays to be launched for games, they have to be added via the right-click menu. Select one or more games, right-click, go to "GlosSI Integration" and click add. The games should now be added (unless they are Steam games, since most Steam games natively support the Steam overlay). If Steam is already running, it must be restarted for the changes to take effect. Games are added irrespective of their installation status.
+For Steam overlays to be launched for games, they have to be added via the right-click menu. Select one or more games, right-click, go to "GlosSI Integration" and click "Add Integration". The games should now be added (unless they are Steam games, since most Steam games natively support the Steam overlay). If Steam is already running, it must be restarted for the changes to take effect. Games are added irrespective of their installation status.
+
+### Restarting Steam
+Simply closing the Steam window is not enough to restart Steam. Instead, there are two simple ways to completely exit Steam:
+- In top-left corner of the Steam application, press "Steam" and then "Exit".
+- Right-click the Steam icon in the system tray, and press "Exit".
 
 ## Removing integration
 To remove the Steam overlay for games, click on "Remove Integration" instead of "Add Integration".
 
 ## Tags
-The extension currently uses two tags, "[GI] Integrated" and "[GI] Ignored". There is generally no reason to touch the "[GI] Integrated", unless you are adding/removing Steam shortcuts manually. The "[GI] Ignored" can be freely removed and added to games. A game with the "[GI] Ignored" will be treated as non-existent to the extension (i.e. no adding/removing of integration and no launching of Steam shortcuts).
+The extension currently uses two tags, "[GI] Integrated" and "[GI] Ignored". There is generally no reason to touch the "[GI] Integrated", unless you are adding/removing Steam shortcuts manually. The "[GI] Ignored" can be freely removed and added to games. A game with the "[GI] Ignored" will be treated as non-existent by the extension (i.e. no adding/removing of integration and no launching of Steam shortcuts).
 
 ## Top panel button
 Press the button to toggle whether Steam shortcuts should be launched when starting games. The button can also be used while in-game.
