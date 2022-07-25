@@ -6,6 +6,9 @@ Simply closing the Steam window is not enough to restart Steam. Instead, there a
 - In top-left corner of the Steam application, press "Steam" and then "Exit".
 - Right-click the Steam icon in the system tray, and press "Exit".
 
+### Adding integration to Steam games
+Steam games are usually ignored when adding the integration, as they should already use the Steam overlay (and Steam input). In case you have Steam games that do not support the Steam overlay, they can still be added. To do so, make sure to only select the relevant Steam games when clicking on "Add Integration".
+
 ## Removing integration
 To remove the Steam overlay for games, click on "Remove Integration" instead of "Add Integration".
 
