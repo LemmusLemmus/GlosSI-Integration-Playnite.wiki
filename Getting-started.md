@@ -10,14 +10,14 @@ You can modify the behavior of the extension via the settings panel. Only the pa
 The default configuration to be used when automatically creating Steam shortcuts for games can be changed via the "Edit the GlosSI configuration used when creating new shortcuts" button. This will open the `.json` file used to store configurations. It can either be modified directly or you can replace its contents with a configuration made through the GlosSIConfig user interface.
 
 #### Default Steam overlay
-A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see "[adding integration](Usage#adding-integration)" for how to add a game specific overlay). To use a default Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe and then enter the name of the shortcut in the settings menu.
+A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see "[adding integration](Usage#adding-integration)" for how to add a game specific overlay). To use a default Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe, add it to Steam and then enter the name of the shortcut in the settings menu.
 
 ### Desktop mode settings
 Toggle whether Steam shortcuts should be launched when starting games by default when the application is started.
 
 ### Fullscreen mode settings
 One can toggle whether the extension should be used in fullscreen mode.
-Additionally, a Playnite Steam Overlay can be used. If configured, this Steam overlay will be used while navigating your Playnite library. To use a Playnite Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe and then enter the name of the shortcut in the settings menu.
+Additionally, a Playnite Steam Overlay can be used. If configured, this Steam overlay will be used while navigating your Playnite library. To use a Playnite Steam overlay, please configure the Steam shortcut via GlosSIConfig.exe, add it to Steam and then enter the name of the shortcut in the settings menu.
 
 ### Path settings (required)
 The paths to your Steam `shortcuts.vdf` file and GlosSI folder are required.
