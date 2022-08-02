@@ -12,9 +12,11 @@ The default configuration to be used when automatically creating Steam shortcuts
 #### Default Steam overlay
 A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see "[adding integration](Usage#adding-integration)" for how to add a game specific overlay). 
 ##### Configuring the overlay
-Press ➕ to automatically create a new overlay.
+Press ➕ to automatically create a new overlay. Choose a name and an icon (or leave the icon path empty) for the Steam shortcut that will be created. Note that the path to the image may not be changed afterwards, or else Steam will not be able to find it.
 * If you want to add an already existing shortcut, simply enter the name of the shortcut in the settings menu (make sure that it has been added to Steam).
 * If you want to change something about the overlay, edit the shortcut in Steam or in GlosSIConfig. Note that if the name is changed it also has to be updated in the settings menu.
+
+![Screenshot](https://user-images.githubusercontent.com/63229554/182234020-cc6feb15-a6a3-48fa-814f-c0c7cbdc0e72.png)
 
 ### Desktop mode settings
 Toggle whether Steam shortcuts should be launched when starting games by default when the application is started.
