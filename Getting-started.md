@@ -16,7 +16,7 @@ Press ➕ to automatically create a new overlay. Choose a name and an icon (or l
 * If you want to add an already existing shortcut, simply enter the name of the shortcut in the settings menu (make sure that it has been added to Steam).
 * If you want to change something about the overlay, edit the shortcut in Steam or in GlosSIConfig. Note that if the name is changed it also has to be updated in the settings menu.
 
-![Screenshot](https://user-images.githubusercontent.com/63229554/182234020-cc6feb15-a6a3-48fa-814f-c0c7cbdc0e72.png)
+![Screenshot](https://raw.githubusercontent.com/LemmusLemmus/GlosSI-Integration-Playnite/main/Screenshots/OverlayShortcutCreationDefault.png)
 
 ### Desktop mode settings
 Toggle whether Steam shortcuts should be launched when starting games by default when the application is started.
