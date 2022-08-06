@@ -28,7 +28,8 @@ Additionally, a Playnite Steam Overlay can be used. If configured, this Steam ov
 ### Path settings (required)
 The paths to your Steam `shortcuts.vdf` file and GlosSI folder are required.
 
-`shortcuts.vdf` is the file that stores information about the non-Steam shortcuts. If it was not automatically found, it can be found in your Steam installation folder, under `Steam\userdata\<your ID>\config`. The GlosSI folder is the folder where GlosSIConfig.exe and GlosSITarget.exe is located.
+- `shortcuts.vdf` is the file that stores information about the non-Steam shortcuts. If it was not automatically found, it can be found in your Steam installation folder, under `Steam\userdata\<your ID>\config`.
+- The GlosSI folder is the folder where GlosSIConfig.exe and GlosSITarget.exe can be found.
 
 ## Using the extension with controllers
 If you have a controller connected, you may want to use Steam's big-picture overlay. To do so, make sure to enable in the Steam "Settings" → "In-Game" → "Use the Big Picture Overlay when using a Steam Input Enabled controller from the desktop." Also check out "Settings" → "Controller" → "General Controller Settings" and enable everything that is relevant to you.
