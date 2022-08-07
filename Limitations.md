@@ -13,5 +13,6 @@ All other game properties should be modifiable without any problems.
 
 ## Miscellaneous
 - Steam shortcuts will be added to Steam, as such they will be present in your Steam library. If they are clogging up your library, do not remove them, as it will break the integration. Instead, simply hide the games in Steam via right-click → Manage → Hide.
-- Game names containing Unicode characters are currently not supported. This will hopefully be fixed soon.
+- Game names containing Unicode characters are currently not supported. The next GlosSI release should hopefully fix this.
 - Game names that are identical (when illegal file name characters have been removed) will overwrite and use the same `.json` configuration file. This should generally not be a problem.
+- For "Add Integration" to automatically avoid Steam games, the source of the Steam games should be set to "Steam" (case insensitive).
