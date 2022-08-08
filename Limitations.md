@@ -3,7 +3,7 @@ Table over where it is OK to change the name and icon of a game/shortcut that ha
 | Modification  | Playnite | GlosSIConfig | Steam |
 | :---  | :---: | :---: | :---: |
 | Name  | ⚠️ | ❌ | ❌ |
-| Icon  | ⚠️ | ✔️ | ✔️ |
+| Icon  | ⚠️ | - | ✔️ |
 
 - If the name of the game is changed in Playnite, the overlay will no longer be able to launch. Simply removing and re-adding the integration should fix the issue.
 - If the name of the game is changed in GlosSIConfig or Steam, the overlay will no longer be able to launch. To fix this, either change the name of the game in Playnite to match that which was set using GlosSIConfig or Steam, or remove and re-add the integration.
