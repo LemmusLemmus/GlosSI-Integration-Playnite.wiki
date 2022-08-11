@@ -33,6 +33,3 @@ The paths to your Steam `shortcuts.vdf` file and GlosSI folder are required.
 
 ## Using the extension with controllers
 If you have a controller connected, you may want to use Steam's big-picture overlay. To do so, make sure to enable in the Steam "Settings" → "In-Game" → "Use the Big Picture Overlay when using a Steam Input Enabled controller from the desktop." Also check out "Settings" → "Controller" → "General Controller Settings" and enable everything that is relevant to you.
-
-
-**Tip:** If the name of the Playnite game is identical to the name of a Steam game, community controller mappings for the game can be found in the overlay!
