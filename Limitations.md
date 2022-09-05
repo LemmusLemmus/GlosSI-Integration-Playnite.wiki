@@ -13,7 +13,6 @@ Table over where it is OK to change the name and icon of a game/shortcut that ha
 All other game properties should be modifiable without any problems.
 
 ## Miscellaneous
-- Game names and icon paths containing Unicode characters are not supported by the latest (as of writing this) GlosSI version (0.0.7.0). The next GlosSI release should fix this. If you are feeling experimental, the latest GlosSI snapshot builds can be found [here](https://ci.appveyor.com/project/Alia5/glossi/history).
 - Game names that are identical (when illegal file name characters have been removed) will overwrite and use the same `.json` configuration file. This should generally not be a problem.
 - Steam shortcuts will be added to Steam, as such they will be present in your Steam library. These Steam shortcuts only open the overlay associated with the game and not the game itself. If they are clogging up your Steam library, do not remove them, as it will break the integration. Instead, simply hide the games in Steam via right-click → Manage → Hide.
 - For "Add Integration" to automatically avoid Steam games, the source of the Steam games should be set to "Steam" (case insensitive).
