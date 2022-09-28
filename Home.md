@@ -1,4 +1,4 @@
 ## Welcome to the wiki for this [GlosSI](https://glossi.flatspot.pictures/) Integration [Playnite](https://playnite.link/) Extension!
 - Read the [README.md](https://github.com/LemmusLemmus/GlosSI-Integration-Playnite#readme) for information on what the purpose of this extension is.
 - Navigate this wiki via the sidebar for information on how to use this extension.
-- If you cannot find the information you are looking for on this wiki, visit the [GlosSI Discord server](https://discord.gg/T9b4D5y) for any questions related to GlosSI and visit the [Playnite Discord server](https://discord.gg/BrtABqe) for any questions related to Playnite or this extension.
+- If you cannot find the information you are looking for on this wiki, visit the [GlosSI Discord server](https://discord.gg/T9b4D5y) for any questions related to GlosSI and visit the [Playnite Discord server](https://discord.gg/BrtABqe) for any questions related to Playnite or extensions in general. For questions related to this specific extension, visit the `#glossi-playnite-integration` text channel in the GlosSI Discord server.
