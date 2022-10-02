@@ -1,5 +1,5 @@
 ## Prerequisites
-Playnite 9, Steam and GlosSI must be installed. The latest version of GlosSI can be downloaded [here](https://github.com/Alia5/GlosSI/releases). For instructions on how to install GlosSI, take a look at the [GlosSI Discord](https://discord.gg/T9b4D5y) `#spoonfeeding` text channel. For instructions on how to install Playnite extensions like this one, see the [relevant Playnite wiki page](https://github.com/JosefNemec/Playnite/wiki/Installing-scripts-and-plugins).
+Playnite 9, Steam and GlosSI must be installed. The latest version of GlosSI can be downloaded [here](https://github.com/Alia5/GlosSI/releases). For instructions on how to install GlosSI, take a look at the [GlosSI website](https://glossi.flatspot.pictures/#usage). For instructions on how to install Playnite extensions like this one, see the [relevant Playnite wiki page](https://github.com/JosefNemec/Playnite/wiki/Installing-scripts-and-plugins).
 
 ## Configuring settings
 You can modify the behavior of the extension via the settings panel. Only the path settings are required to be set.
