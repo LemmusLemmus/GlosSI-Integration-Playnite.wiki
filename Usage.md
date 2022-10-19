@@ -10,7 +10,7 @@ Simply closing the Steam window is not enough to restart Steam. Instead, there a
 Steam games are usually ignored when adding the integration, as they should already use the Steam overlay (and Steam input). In case you have Steam games that do not support the Steam overlay, they can still be added. To do so, make sure to only select the relevant Steam games when clicking on "Add Integration".
 
 ## Removing integration
-To remove the Steam overlay for games, click on "Remove Integration" instead of "Add Integration".
+To remove the Steam overlay for games, click on "Remove Integration" instead of "Add Integration". This will remove the game's Steam shortcut and GlosSI configuration.
 
 ## Tags
 The extension currently uses two tags, "[GI] Integrated" and "[GI] Ignored". There is generally no reason to touch the "[GI] Integrated", unless you are adding/removing Steam shortcuts manually. The "[GI] Ignored" can be freely removed and added to games. A game with the "[GI] Ignored" will be treated as non-existent by the extension (i.e. no adding/removing of integration and no launching of Steam shortcuts).
