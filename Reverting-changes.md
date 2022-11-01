@@ -2,7 +2,9 @@
 <br><br>After reverting any changes, remember that Steam has to be [restarted](https://github.com/LemmusLemmus/GlosSI-Integration-Playnite/wiki/Usage#restarting-steam) for the changes to take effect.
 
 ## Reverting changes automatically
-To revert all changes made by the extension, select every integrated game (including hidden games) in your library and click on "Remove Integration" in the right-click menu. If this doesn't work, or if something else went wrong and you want to return your Steam shortcuts to exactly how they were before you used this plugin, follow the instructions below.
+To revert all changes made by the extension, select every integrated game (including hidden games) in your library and click on "Remove Integration" in the right-click menu. If used, the Playnite and default overlay can be removed either via GlosSIConfig or Steam.
+
+If this does not work, or if something else went wrong and you want to return your Steam shortcuts to exactly how they were before you used this plugin, follow the instructions below.
 
 ## Reverting changes manually
 There are three ways to go about doing this, see below. After following the instructions below, feel free to remove the "[GI] integrated" tag from the games in Playnite.
