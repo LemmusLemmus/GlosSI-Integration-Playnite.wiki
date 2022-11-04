@@ -7,7 +7,10 @@ You can modify the behavior of the extension via the settings panel. Only the pa
 ### General settings
 
 #### Editing the GlosSI configuration used when creating new shortcuts
-The default configuration to be used when automatically creating Steam shortcuts for games can be changed via the "Edit the GlosSI configuration used when creating new shortcuts" button. This will open the `.json` file used to store configurations. It can either be modified directly or you can replace its contents with a configuration made through the GlosSIConfig user interface.
+If you are familiar with GlosSI, the default configuration to be used when automatically creating Steam shortcuts for games can be changed via the "Edit the GlosSI configuration used when creating new shortcuts" button. This will open the `.json` file used to store configurations. It can either be modified directly or you can replace its contents with a configuration made through the GlosSIConfig user interface.
+
+#### Closing the game when the overlay is closed
+Enable "When the game overlay is closed, also close the game" if you want the Steam overlay button "Force Quit"/"Exit Shortcut" to also kill the game (instead of only killing the overlay).
 
 #### Default Steam overlay
 A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see "[adding integration](Usage#adding-integration)" for how to add a game specific overlay). 
