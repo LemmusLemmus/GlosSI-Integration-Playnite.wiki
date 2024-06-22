@@ -1,5 +1,5 @@
 ## Prerequisites
-Playnite 9, Steam and GlosSI must be installed. The latest version of GlosSI ~~can be downloaded [here](https://glossi.flatspot.pictures/#downloads)~~ Maintenence of GlosSI has stopped for the time being, see the [GlosSI GitHub readme](https://github.com/Alia5/GlosSI). ~~For instructions on how to install GlosSI, take a look at the [GlosSI website](https://glossi.flatspot.pictures/#usage).~~ For instructions on how to install Playnite extensions like this one, see the [relevant Playnite wiki page](https://github.com/JosefNemec/Playnite/wiki/Installing-scripts-and-plugins). Note that you can use GlosSI and Playnite without this extension: the extension simply automates things.
+Playnite 9 or 10 (latest version as of writing), Steam and GlosSI must be installed. The latest version of GlosSI ~~can be downloaded [here](https://glossi.flatspot.pictures/#downloads)~~ Maintenence of GlosSI has stopped for the time being, see the [GlosSI GitHub readme](https://github.com/Alia5/GlosSI). ~~For instructions on how to install GlosSI, take a look at the [GlosSI website](https://glossi.flatspot.pictures/#usage).~~ For instructions on how to install Playnite extensions like this one, see the [relevant Playnite wiki page](https://github.com/JosefNemec/Playnite/wiki/Installing-scripts-and-plugins). Note that you can use GlosSI and Playnite without this extension: the extension simply automates things.
 
 ## Configuring settings
 You can modify the behavior of the extension via the settings panel. Only the path settings are required to be set.
@@ -10,7 +10,7 @@ You can modify the behavior of the extension via the settings panel. Only the pa
 If you are familiar with GlosSI, the default configuration to be used when automatically creating Steam shortcuts for games can be changed via the "Edit the GlosSI configuration used when creating new shortcuts" button. This will open the `.json` file used to store configurations. It can either be modified directly or you can replace its contents with a configuration made through the GlosSIConfig user interface.
 
 #### Closing the game when the overlay is closed
-Enable "When the game overlay is closed, also close the game" if you want the Steam overlay button "Force Quit"/"Exit Shortcut" to also kill the game (instead of only killing the overlay).
+Enable "When the game overlay is closed, also close the game" if you want the Steam overlay button "Force Quit"/"Exit Shortcut" to also kill the game (instead of only killing the overlay). <sub><sup>Note that support for this is currently spotty: it may not work for some games, due to multiple executables being used by the game. This could be fixed in the future...</sup></sub>
 
 #### Default Steam overlay
 A default Steam overlay can be used. When the integration is enabled, the default Steam overlay will be opened if the game lacks a game specific overlay (see "[adding integration](Usage#adding-integration)" for how to add a game specific overlay). 
