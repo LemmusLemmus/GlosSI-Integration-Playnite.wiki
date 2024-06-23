@@ -23,7 +23,7 @@ Press the button to toggle whether Steam shortcuts should be launched when start
 ## Starting & closing games
 Depending on your settings, when launching a game that has been added (i.e. has the "[GI] Integrated" tag) any currently running GlosSI Steam shortcuts will be closed and the overlay specific to the game will be opened (or the default overlay, if enabled and if no game specific overlay has been set for the game). When closing the game, the overlay will be closed, and if Playnite is running in Fullscreen mode with a [Playnite Steam Overlay configured](Getting-started#fullscreen-mode-settings), that overlay will be launched.
 
-### From Steam <sub><sup>(This section applies to the yet to be released v1.2.0)</sub></sup>
+### From Steam
 The three different types of overlays behave differently when launched from Steam:
 - Every time a game is added via "Add integration", a corresponding Steam shortcut will be created. This shortcut can be launched with Steam, in which case the game will be launched through Playnite.
 - The default overlay is a single Steam shortcut, which when launched starts nothing: only the GlosSITarget overlay will be started. This can be useful if you want to use Steam input for some game/application not launched through Playnite or Steam.
